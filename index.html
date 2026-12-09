@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EVA · USDT y pesos colombianos para personas y empresas</title>
+<meta name="claude:search" content="Borrador v5 de página institucional en español para un negocio colombiano de compra y venta de USDT, pagos por Bre-B y mesa OTC. Estilo corporativo fintech: hero con degradado intenso y titular centrado, fila de aliados, bloque de declaración, cuatro tarjetas verdes grandes, pestañas de servicios, pasos y pie con nombre gigante. Marcadores amarillos para datos de marca.">
+<meta name="description" content="Compra y venta de USDT por pesos colombianos, pagos por Bre-B y mesa OTC, con verificación de identidad en cada operación.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Crect width=%2248%22 height=%2248%22 rx=%2211%22 fill=%22%230B0F0E%22/%3E%3Cg transform=%22translate(6 6) scale(.75)%22%3E%3Cpath d=%22M24 2 L44 14 L36 19 L24 12 Z%22 fill=%22%23fff%22/%3E%3Cpath d=%22M24 2 L44 14 L36 19 L24 12 Z%22 fill=%22%23fff%22 transform=%22rotate(120 24 24)%22/%3E%3Cpath d=%22M24 2 L44 14 L36 19 L24 12 Z%22 fill=%22%23fff%22 transform=%22rotate(240 24 24)%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== MARCA (placeholders) ===== */
+:root{--brand:#123F39;--brand-d:#0C2E2A;--brand-2:#2E8B73;--accent:#D9B45A;--yellow:#FFD23F;--ink:#0B0F0E;--mut:#5B6664;--soft:#F2F4F3;--line:#E3E8E6;--f:"Inter",system-ui,sans-serif;--pad:clamp(20px,5vw,72px);--r:22px;--sec:clamp(88px,10vw,144px);--gap:clamp(18px,2vw,24px)}
+*{box-sizing:border-box;margin:0}
+body{animation:in .6s ease-out both;background:#fff;color:var(--ink);font:400 18px/1.55 var(--f);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;box-shadow:0 0 0 6px var(--ink)}
+.ph{background:var(--yellow);color:var(--ink);padding:0 5px;border-radius:4px}
+h1,h2,h3{font-weight:500;letter-spacing:-.035em;line-height:1.05}
+.btn{display:inline-block;padding:15px 28px;border-radius:12px;font-weight:600;font-size:16px;background:var(--ink);color:#fff;transition:background .2s,color .2s;white-space:nowrap}
+.btn:hover{background:var(--accent);color:var(--ink)}
+.btn.light{background:#fff;color:var(--ink)}.btn.light:hover{background:var(--accent)}
+.btn.sm{padding:11px 20px;font-size:15px}
+/* nav */
+.top{position:fixed;inset:0 0 auto 0;z-index:30;height:68px;display:flex;align-items:center;gap:34px;padding:0 var(--pad);background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:19px;white-space:nowrap}
+.logo .mk{width:34px;height:34px;flex:none}.logo .lw{font-weight:600;font-size:20px;letter-spacing:.22em;color:var(--ink)}
+.top nav{display:flex;gap:26px;font-size:15px;font-weight:500;flex:1}
+.top nav a{white-space:nowrap}.top nav a:hover{color:var(--brand)}
+.dd::after{content:"";display:inline-block;margin-left:7px;width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.chip{font-size:15px;font-weight:500}
+.top .acts{display:flex;gap:16px;align-items:center}
+/* hero */
+.hero{position:relative;min-height:min(100svh,820px);padding:170px var(--pad) 110px;display:flex;flex-direction:column;align-items:center;text-align:center;color:#fff;overflow:hidden;background:linear-gradient(180deg,#0C2E2A 0%,#123F39 60%,#1A5249 88%,#2E8B73 100%)}
+.hero .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.3;pointer-events:none}
+.hero .b1{width:46vw;height:46vw;left:-12vw;bottom:-22vw;background:#D9B45A}.hero .b2{width:40vw;height:40vw;right:-10vw;top:10%;background:#3BA88A}
+.tag{display:inline-block;padding:9px 18px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);font-size:13px;font-weight:600;letter-spacing:.06em;margin-bottom:34px;position:relative}
+.hero h1{font-size:clamp(44px,7.4vw,112px);max-width:11em;position:relative}
+.hero p.l{font-size:clamp(17px,1.5vw,21px);max-width:34em;margin:30px 0 40px;color:#fff;position:relative}
+.hero .btn{position:relative}
+.hilo{position:relative;width:min(760px,92%);margin:56px auto 0;height:90px}.hilo svg{width:100%;height:100%;overflow:visible}.hilo path{fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round}.hilo .n{fill:#0C2E2A;stroke:var(--accent);stroke-width:3}.hilo text{fill:#fff;font:700 15px var(--f);text-anchor:middle}
+.mb{display:none;background:#fff;color:var(--ink);border:1.5px solid var(--ink);border-radius:12px;padding:9px 16px;font:600 15px var(--f);cursor:pointer;transition:background .2s,color .2s}.mb:hover,.mb[aria-expanded=true]{background:var(--ink);color:#fff}
+@media(max-width:1100px){.mb{display:inline-block}.top nav.open{display:flex;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;gap:0;padding:8px var(--pad) 16px;border-bottom:1px solid var(--line)}.top nav.open a{padding:14px 0;border-bottom:1px solid var(--line)}}
+
+/* trusted */
+.trust{padding:56px var(--pad) 70px;text-align:center}
+.trust h3{margin-bottom:30px;font-size:clamp(20px,2vw,26px);font-weight:600;letter-spacing:-.02em}
+.trust p{color:var(--mut);margin:8px 0 34px;font-size:16px}
+.trust .row{display:flex;gap:clamp(28px,6vw,90px);justify-content:center;flex-wrap:wrap}
+.trust .row span{font:700 clamp(22px,2.6vw,34px) var(--f);letter-spacing:-.04em;color:#222}
+/* statement */
+.state{background:var(--soft);padding:var(--sec) var(--pad);text-align:center}
+.state h2{font-size:clamp(32px,4.6vw,66px);max-width:15em;margin:0 auto}
+.words{font:500 clamp(30px,4.4vw,62px)/1.12 var(--f);letter-spacing:-.04em;max-width:16em;margin:0 auto}
+.words .w{opacity:.18}
+.state p.s{max-width:36em;margin:26px auto 34px;color:var(--mut)}
+.state .ph.small{display:inline-block;margin-top:24px;font-size:14px}
+/* pills marquee */
+.pills{overflow:hidden;padding:60px 0}
+.ptrack{display:flex;gap:18px;width:max-content;font:700 clamp(30px,5vw,70px) var(--f);letter-spacing:-.04em}
+.ptrack span{padding:6px 28px;border-radius:18px;color:#B9C0BE;white-space:nowrap;transition:background .4s,color .4s}
+.ptrack span.on{background:var(--accent);color:var(--ink)}
+/* cards 2x2 */
+.offer{padding:var(--sec) var(--pad)}
+.offer>h2{font-size:clamp(34px,4.8vw,70px);max-width:12em}
+.offer>p{margin:24px 0 56px;max-width:34em;color:var(--mut)}
+.g4{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+.c{background:#1A4C45;color:#fff;border-radius:var(--r);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);transition:background .4s,transform .4s;padding:clamp(28px,3.4vw,52px);min-height:340px;display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+.c:hover{background:#123F39;transform:translateY(-4px)}.c .ic{width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.1);display:grid;place-items:center;margin-bottom:26px}.c .ic svg{width:26px;height:26px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.c h3{font-size:clamp(28px,3vw,42px);margin-bottom:16px}
+.c p{color:#ECE6D6;font-size:17px;max-width:30em}
+.c .btn{align-self:flex-start}
+/* mapa punteado + pastillas */
+.map{padding:30px var(--pad) 0;text-align:center}
+.map svg{width:min(360px,70%);height:auto;display:block;margin:0 auto}
+.map .dots{fill:#C9CFCD}.map .pin{fill:#2E8B73}
+.pills{overflow:hidden;padding:30px 0 0}
+/* spotlight asimétrico */
+.spot{margin:0 var(--pad);display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+.spot .sl{background:#243B37;color:#fff;border-radius:28px 150px 28px 28px;padding:clamp(34px,5vw,80px);display:flex;flex-direction:column;justify-content:center}
+.spot h2{font-size:clamp(32px,4.2vw,60px)}
+.spot p{margin:22px 0 32px;color:#D8D2C2;max-width:28em}
+.spot .btn{align-self:flex-start;background:var(--accent);color:var(--ink)}.spot .btn:hover{background:#fff}
+.spot .sr{border-radius:150px 28px 28px 28px;min-height:420px;background:linear-gradient(160deg,rgba(6,67,59,.05),rgba(6,67,59,.32)),url(img/oficina.webp) center/cover;filter:saturate(.88);overflow:hidden}
+.spot .sr svg{width:min(70%,340px)}
+/* pestañas a pantalla completa */
+.tabs{background:linear-gradient(180deg,#123F39,#0C2E2A);color:#fff;padding:var(--sec) var(--pad);text-align:center;margin-top:var(--sec)}
+.tabs h2{font-size:clamp(34px,4.8vw,70px);max-width:12em;margin:0 auto}
+.tabs>p{max-width:36em;margin:22px auto 0;color:#E2DCCB}
+.tl{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;max-width:760px;margin:44px auto 34px;padding:10px;border-radius:30px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2)}
+.tl button{flex:1 1 30%;font:600 15px var(--f);padding:13px 18px;border-radius:999px;border:0;background:transparent;color:#fff;cursor:pointer;transition:background .2s,color .2s}
+.tl button[aria-selected=true]{background:var(--accent);color:var(--ink)}
+.tp{display:none;text-align:left;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
+.tp.on{display:grid;animation:fade .5s}
+@keyframes in{from{opacity:0}to{opacity:1}}@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.tp .viz{min-height:360px;border-radius:28px;background:linear-gradient(160deg,rgba(6,67,59,.05),rgba(6,67,59,.32)),var(--img,url(img/persona.webp)) center/cover;filter:saturate(.88);position:relative;overflow:hidden;color:transparent;font-size:0}.tp .viz::after{content:attr(data-l);position:absolute;left:18px;bottom:18px;background:var(--accent);color:var(--ink);padding:10px 16px;border-radius:999px;font:600 15px var(--f)}
+.tp .txt{background:#fff;color:var(--ink);border-radius:150px 28px 28px 28px;padding:clamp(32px,5vw,70px) clamp(28px,4vw,64px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.tp h3{font-size:clamp(26px,3.2vw,44px);margin-bottom:16px}.tp p{color:var(--mut);max-width:28em;margin-bottom:26px}
+/* pasos */
+.steps{padding:var(--sec) var(--pad)}
+.steps h2{font-size:clamp(34px,4.8vw,70px);margin-bottom:56px}
+.rail{position:relative;margin-left:10px;padding-left:clamp(28px,5vw,70px);border-left:2px solid var(--line);display:grid;gap:clamp(44px,8vh,90px)}
+.rail .fill{position:absolute;left:-2px;top:0;width:2px;height:100%;background:var(--accent);transform-origin:top;transform:scaleY(0)}
+.step{position:relative;transition:opacity .5s}.js .step{opacity:.3}.js .step.on{opacity:1}.step.on{opacity:1}
+.step::before{content:"";position:absolute;left:calc(-1*clamp(28px,5vw,70px) - 8px);top:.55em;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand-2)}
+.step h3{font-size:clamp(26px,3.4vw,48px)}.step p{margin-top:10px;color:var(--mut);max-width:28em}
+/* flujo de 4 pasos */
+.flujo{background:var(--brand-d);color:#fff;display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,90px);align-items:center;min-height:100svh;padding:96px var(--pad) 40px;margin-top:var(--sec)}
+.flujo h2{font-size:clamp(34px,4.8vw,70px);max-width:10em}.flujo .ftx p{color:#E6E1D2;margin-top:22px;max-width:28em}
+.vs{position:relative;padding-left:56px}
+.vs:before,.vfill{content:"";position:absolute;left:19px;top:22px;bottom:22px;width:3px;background:rgba(255,255,255,.2)}
+.vfill{background:var(--accent);transform-origin:top;transform:scaleY(1)}
+.vi{position:relative;display:flex;align-items:center;gap:18px;padding:14px 22px;border-radius:18px;margin:10px 0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);transition:background .5s,color .5s,transform .5s,box-shadow .5s,opacity .5s}
+.vi:before{content:"";position:absolute;left:-46px;width:20px;height:20px;border-radius:50%;background:var(--accent);border:4px solid var(--brand-d);transition:background .5s}
+.vi b{font-size:clamp(17px,1.5vw,20px);font-weight:600;display:block}.vi span{font-size:15px;color:#E6E1D2;transition:color .5s}
+.vi em{margin-left:auto;font:600 12px var(--f);font-style:normal;padding:5px 10px;border-radius:999px;background:var(--accent);color:var(--ink);opacity:0;transition:opacity .3s}
+.js .vi{opacity:.5}.js .vi.done{opacity:1}
+.js .vi.pend:before{background:var(--brand-d);box-shadow:inset 0 0 0 2px rgba(255,255,255,.4)}
+.js .vi.on{opacity:1;background:#fff;color:var(--ink);transform:translateX(14px);box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.js .vi.on span{color:var(--mut)}.js .vi.on em{opacity:1}
+.vend{display:flex;gap:12px;align-items:center;margin-left:-56px;font-weight:600}
+.mini{width:42px;height:42px;border-radius:50%;background:var(--accent);color:var(--ink);display:grid;place-items:center;font:700 11px var(--f)}.mini.cop{background:var(--brand-2);color:#fff}
+@media(max-width:860px){.flujo{grid-template-columns:1fr}.js .vi.on{transform:none}}
+/* por qué */
+.why{padding:0 var(--pad) var(--sec)}
+.why h2{font-size:clamp(34px,4.8vw,70px);margin-bottom:46px}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+.k{background:var(--soft);border-radius:var(--r);padding:34px;min-height:230px;display:flex;flex-direction:column;justify-content:flex-end}
+.k h3{font-size:26px;margin-bottom:8px}.k p{color:var(--mut);font-size:16px}
+/* cta + pie */
+.cta{margin:0 var(--pad);border-radius:30px;background:linear-gradient(135deg,var(--brand-d),var(--brand));color:#fff;text-align:center;padding:clamp(60px,9vw,130px) var(--pad)}
+.cta h2{font-size:clamp(36px,5.8vw,88px);max-width:10em;margin:0 auto}
+.cta p{margin:22px auto 32px;max-width:30em;color:#E6E1D2}
+.cta .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cta .btn{background:var(--accent);color:var(--ink)}.cta .btn:hover{background:#fff}
+.cta .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}.cta .btn.ghost:hover{background:#fff;color:var(--brand)}
+.cta .s{font-size:14px;margin-top:22px;color:#E6E1D2}
+footer{background:#123F39;color:#fff;margin-top:40px;padding:70px var(--pad) 0;overflow:hidden}
+.cols{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:40px;font-size:15px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.18)}
+.cols b{display:block;font-weight:600;margin-bottom:14px}.cols a{display:block;margin:8px 0;color:#E2DCCB}.cols a:hover{color:#fff}
+.soc{display:flex;gap:14px;margin-top:28px;align-items:center}.soc span{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;font:700 13px var(--f)}.legal{margin-top:20px;font-size:12px;line-height:1.6;color:#E6E1D2;max-width:110ch}
+.wm{display:flex;align-items:center;gap:.12em;font:600 clamp(90px,22vw,340px)/.82 var(--f);letter-spacing:.1em;margin:40px 0 -.12em -.04em;white-space:nowrap;color:#fff}.wm .mkb{width:.8em;height:.8em;flex:none}
+@media(max-width:1100px){.top nav{display:none}.top .logo{flex:1}}
+@media(max-width:860px){.chip{display:none}.top{gap:10px}.top .logo{flex:1}.logo{font-size:14px}
+.g4,.cards3,.spot,.tp.on{grid-template-columns:1fr}.cols{grid-template-columns:1fr 1fr}.hero{padding-top:130px}}
+@media(max-width:480px){.top .acts .btn{display:none}}
+@media(prefers-reduced-motion:reduce){body,.c{animation:none;transition:none}.words .w{opacity:1}.step{opacity:1}.rail .fill{transform:none}}
+.cta{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,5vw,80px);align-items:start;text-align:left}
+.cta .cl h2{margin:0}.cta .cl p{margin:22px 0 0}
+.fm{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,3vw,36px);display:grid;gap:16px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fd{display:grid;gap:6px}.fd label{font-size:14px;font-weight:600}.fd .op{font-weight:400;color:var(--mut)}
+.fd input,.fd select{font:16px var(--f);color:var(--ink);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff;width:100%}
+.fd input:focus,.fd select:focus{outline:3px solid var(--accent);outline-offset:1px;border-color:var(--ink)}
+.fd [aria-invalid=true]{border-color:#B42318}
+.er{color:#B42318;font-size:13px;min-height:0}.er:empty{display:none}
+.ck{grid-template-columns:auto 1fr;align-items:start;column-gap:10px}.ck input{width:20px;height:20px;margin-top:2px;accent-color:var(--brand)}.ck label{font-weight:400;font-size:14px}.ck label a{color:var(--brand);text-decoration:underline}.ck .er{grid-column:2}
+.fm .btn{justify-self:start;background:var(--ink);color:#fff}.fm .btn:hover{background:var(--brand)}.fm .btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.dir{font-size:14px;color:var(--mut);margin:0}.dir a{color:var(--brand);text-decoration:underline}
+@media(max-width:860px){.cta{grid-template-columns:1fr}.f2{grid-template-columns:1fr}}
+.val{list-style:none;padding:0;margin:40px auto 36px;max-width:1000px;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);text-align:left}.val li{border-top:2px solid var(--accent);padding-top:16px;display:grid;gap:6px}.val b{font-size:18px}.val span{color:var(--mut);font-size:15px;line-height:1.5}@media(max-width:860px){.val{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#inicio" aria-label="EVA, inicio"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2 L44 14 L36 19 L24 12 Z" fill="var(--ink)"/><path d="M24 2 L44 14 L36 19 L24 12 Z" fill="var(--ink)" transform="rotate(120 24 24)"/><path d="M24 2 L44 14 L36 19 L24 12 Z" fill="var(--ink)" transform="rotate(240 24 24)"/></svg><span class="lw">EVA</span></a>
+  <nav id="nv" aria-label="Principal"><a class="dd" href="#ofrecemos">Qué ofrecemos</a><a class="dd" href="#quienes">Quiénes somos</a><a href="#como">Cómo funciona</a><a href="#porque">Por qué elegirnos</a></nav>
+  <div class="acts"><button class="mb" aria-expanded="false" aria-controls="nv">Menú</button><span class="chip">CO</span><a class="btn sm" href="#contacto">Contacto</a></div>
+</header>
+<main id="inicio">
+<section class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <span class="tag">USDT · PESOS COLOMBIANOS · BRE-B</span>
+  <h1 data-lines>Dólares digitales y pesos, conectados.</h1>
+  <p class="l">Compramos y vendemos USDT en Colombia, pagamos por Bre-B y atendemos montos grandes en mesa OTC, con identidad verificada en cada operación.</p>
+  <a class="btn" href="#contacto">Empezar ahora</a>
+  <div class="hilo" aria-hidden="true"><svg viewBox="0 0 760 90"><path id="hp" d="M52 45 C 220 -10, 330 100, 440 45 S 640 10, 708 45"/><circle class="n" cx="52" cy="45" r="34"/><circle class="n" cx="708" cy="45" r="34"/><text x="52" y="50">USDT</text><text x="708" y="50">COP</text></svg></div>
+</section>
+
+<section class="trust">
+  <h3>Operamos con controles de cumplimiento.</h3>
+  <div class="row"><span>KYC</span><span>Prevención AML</span></div>
+</section>
+
+<section class="state" id="quienes">
+  <p class="words" id="manifiesto">Somos un equipo que opera con USDT todos los días. Hacemos que pasar de dólares digitales a pesos, y de pesos a dólares digitales, sea claro, rápido y trazable.</p>
+  <ul class="val">
+    <li><b>Rápido</b><span>Recibes tus pesos en menos de 15 minutos desde que aceptas la cotización.</span></li>
+    <li><b>Simple</b><span>Sólo necesitas tu cédula y una cuenta o llave Bre-B a tu nombre.</span></li>
+    <li><b>Seguro</b><span>Pagamos sólo a cuentas a nombre del titular, para que tu plata no termine en manos de otra persona.</span></li>
+  </ul>
+  <a class="btn" href="#contacto">Conócenos</a>
+</section>
+
+
+<div class="pills" aria-hidden="true"><div class="ptrack"><span>USDT ⇄ COP</span><span>Bre-B</span><span>Mesa OTC</span><span>KYC / AML</span><span>Colombia</span><span>USDT ⇄ COP</span><span>Bre-B</span><span>Mesa OTC</span><span>KYC / AML</span><span>Colombia</span></div></div>
+
+<section class="offer" id="ofrecemos">
+  <h2 data-lines>Simplifica, ahorra tiempo y opera con respaldo.</h2>
+  <p>Un servicio central y tres formas de usarlo, según el tamaño y la frecuencia de lo que necesitas mover.</p>
+  <div class="g4">
+    <article class="c"><div><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg></span><h3>Compra y venta de USDT</h3><p>Cambia USDT por pesos colombianos, o pesos por USDT, con un equipo que responde y cumple lo acordado.</p></div><a class="btn" href="#contacto">Quiero operar</a></article>
+    <article class="c"><div><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><h3>Pagos en pesos por Bre-B</h3><p>Cuando vendes USDT, recibes los pesos directo en tu llave Bre-B, con comprobante de la transferencia.</p></div><a class="btn" href="#como">Ver cómo funciona</a></article>
+    <article class="c"><div><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Mesa OTC</h3><p>Para montos grandes negociamos de forma directa y privada, sin mover el mercado abierto.</p></div><a class="btn" href="#contacto">Hablar con la mesa</a></article>
+    <article class="c"><div><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h3>Verificación KYC/AML</h3><p>Validamos identidad y origen de fondos antes de operar. Es parte del servicio, no un trámite aparte.</p></div><a class="btn" href="#porque">Por qué lo hacemos</a></article>
+  </div>
+</section>
+
+<section class="spot">
+  <div class="sl"><h2 data-lines>Mesa OTC para operaciones grandes.</h2><p>Atención directa, condiciones acordadas de antemano y verificación previa. Negociamos de forma privada y con la misma trazabilidad en cada operación.</p><a class="btn" href="#contacto">Contactar la mesa</a></div>
+  <div class="sr" role="img" aria-label="Profesional trabajando en su laptop en una oficina luminosa"></div>
+</section>
+
+<section class="tabs">
+  <h2 data-lines>Un servicio, varias formas de usarlo.</h2>
+  <p>Del cambio de USDT a pesos a la mesa OTC: elige el formato que se ajusta al tamaño de tu operación.</p>
+  <div class="tl" role="tablist"><button role="tab" aria-selected="true" data-t="0">Comprar USDT</button><button role="tab" aria-selected="false" data-t="1">Vender USDT</button><button role="tab" aria-selected="false" data-t="2">Recibir por Bre-B</button><button role="tab" aria-selected="false" data-t="3">Mesa OTC</button></div>
+  <div class="tp on"><div class="viz" data-l="COP → USDT" role="img" aria-label="Persona usando su teléfono"></div><div class="txt"><h3>Comprar USDT con pesos</h3><p>Nos dices el monto, te verificamos y acordamos las condiciones antes de que muevas un solo peso.</p><a class="btn" href="#contacto">Quiero comprar</a></div></div>
+  <div class="tp"><div class="viz" data-l="USDT → COP" style="background-position:70% center" role="img" aria-label="Persona usando su teléfono"></div><div class="txt"><h3>Vender USDT por pesos</h3><p>Liberamos el pago por Bre-B a tu llave y te enviamos el comprobante de la transferencia.</p><a class="btn" href="#contacto">Quiero vender</a></div></div>
+  <div class="tp"><div class="viz" data-l="Bre-B" style="background-position:30% center" role="img" aria-label="Persona usando su teléfono"></div><div class="txt"><h3>Tu pago en tu llave Bre-B</h3><p>Recibes los pesos directo en tu cuenta, sin pasos extra ni intermediarios adicionales.</p><a class="btn" href="#como">Ver los pasos</a></div></div>
+  <div class="tp"><div class="viz" data-l="Mesa OTC" style="--img:url(img/oficina.webp)" role="img" aria-label="Profesional en una oficina"></div><div class="txt"><h3>Mesa OTC</h3><p>Para montos altos, negociamos de forma directa y privada, con la misma verificación y trazabilidad.</p><a class="btn" href="#contacto">Hablar con la mesa</a></div></div>
+</section>
+
+<section class="flujo" id="como">
+  <div class="ftx"><h2 data-lines>De USDT a pesos, en cuatro pasos.</h2><p>Cada operación sigue el mismo camino, y cada paso queda registrado.</p></div>
+  <div class="vs"><i class="vfill"></i>
+    <div class="vend"><span class="mini">USDT</span>Tienes USDT</div>
+    <div class="vi"><div><b>Escríbenos</b><span>Monto y tipo de operación</span></div><em>Ahora</em></div>
+    <div class="vi"><div><b>Verificación</b><span>Identidad y origen de fondos (KYC y AML)</span></div><em>Ahora</em></div>
+    <div class="vi"><div><b>Acuerdo</b><span>Tasa y condiciones, antes de mover nada</span></div><em>Ahora</em></div>
+    <div class="vi"><div><b>Pago Bre-B</b><span>Recibes los pesos y el comprobante</span></div><em>&lt; 15 min</em></div>
+    <div class="vend"><span class="mini cop">COP</span>Recibes pesos</div>
+  </div>
+</section>
+
+<section class="why" id="porque">
+  <h2 data-lines>Por qué elegirnos</h2>
+  <div class="cards3">
+    <article class="k"><h3>Operación rápida</h3><p>Procesos ordenados para no hacerte esperar de más.</p></article>
+    <article class="k"><h3>Cumplimiento primero</h3><p>Verificación de identidad en cada cliente, siempre.</p></article>
+    <article class="k"><h3>Trato directo</h3><p>Hablas con personas del equipo, no con un formulario.</p></article>
+  </div>
+</section>
+
+<section class="cta" id="contacto">
+  <div class="cl">
+    <h2 data-lines>Hablemos de tu operación.</h2>
+    <p>Déjanos tus datos y te escribimos por WhatsApp para contarte cómo sería tu caso, paso a paso.</p>
+    <p class="s">Horario: Lunes a viernes, 8:00 a.m. – 5:00 p.m. (hora Colombia)</p>
+  </div>
+  <!-- Envío: el sitio es estático. Hoy el formulario sólo arma un mensaje y abre WhatsApp (wa.me);
+       no guarda ni envía datos a terceros. Cambiar luego a un backend propio o un servicio de formularios. -->
+  <form class="fm" id="fm" novalidate>
+    <div class="f2">
+      <div class="fd"><label for="f-nom">Nombre</label><input id="f-nom" name="nombre" autocomplete="given-name" required><small class="er" id="e-nom"></small></div>
+      <div class="fd"><label for="f-ape">Apellido</label><input id="f-ape" name="apellido" autocomplete="family-name" required><small class="er" id="e-ape"></small></div>
+    </div>
+    <div class="fd"><label for="f-cel">Celular (WhatsApp)</label><input id="f-cel" name="celular" type="tel" inputmode="tel" autocomplete="tel" placeholder="300 123 4567" required><small class="er" id="e-cel"></small></div>
+    <div class="fd"><label for="f-mail">Correo</label><input id="f-mail" name="correo" type="email" autocomplete="email" required><small class="er" id="e-mail"></small></div>
+    <div class="f2">
+      <div class="fd"><label for="f-que">¿Qué quieres hacer?</label><select id="f-que" name="que" required><option value="">Elige una opción</option><option>Vender USDT</option><option>Comprar USDT</option><option>Otra consulta</option></select><small class="er" id="e-que"></small></div>
+      <div class="fd"><label for="f-mto">Monto aproximado en USDT <span class="op">(opcional)</span></label><input id="f-mto" name="monto" inputmode="decimal" placeholder="Ej. 1.000"></div>
+    </div>
+    
+    <div class="fd ck"><input type="checkbox" id="f-ok" name="autoriza" required><label for="f-ok">He leído y acepto la <a href="politica-datos.html" target="_blank" rel="noopener">Política de privacidad</a></label><small class="er" id="e-ok"></small></div>
+    <button class="btn" type="submit">Enviar</button>
+    <p class="dir">Tratamos tus datos según la Ley 1581 de 2012.</p>
+  </form>
+</section>
+</main>
+<footer>
+  <div class="cols">
+    <div><b>Servicios</b><a href="#ofrecemos">Compra y venta de USDT</a><a href="#ofrecemos">Pagos por Bre-B</a><a href="#ofrecemos">Mesa OTC</a></div>
+    <div><b>Empresa</b><a href="#quienes">Quiénes somos</a><a href="#como">Cómo funciona</a><a href="#porque">Por qué elegirnos</a></div>
+    <div><b>Cumplimiento</b><a href="#quienes">KYC / AML</a><a href="politica-datos.html">Política de datos</a></div>
+    <div><b>Contacto</b><a href="https://wa.me/573150056795" target="_blank" rel="noopener">WhatsApp</a></div>
+  </div>
+  
+  <div class="wm" aria-hidden="true"><svg class="mkb" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2 L44 14 L36 19 L24 12 Z" fill="#fff"/><path d="M24 2 L44 14 L36 19 L24 12 Z" fill="#fff" transform="rotate(120 24 24)"/><path d="M24 2 L44 14 L36 19 L24 12 Z" fill="#fff" transform="rotate(240 24 24)"/></svg>EVA</div>
+</footer>
+<script src="vendor/gsap/gsap.min.js"></script>
+<script src="vendor/gsap/ScrollTrigger.min.js"></script>
+<script src="vendor/gsap/SplitText.min.js"></script>
+<script src="vendor/lenis/lenis.min.js"></script>
+<script>
+(function(){
+  // pestañas
+  var tb=[].slice.call(document.querySelectorAll('.tl button')),tp=[].slice.call(document.querySelectorAll('.tp'));
+  tb.forEach(function(b){b.addEventListener('click',function(){var i=+b.dataset.t;tb.forEach(function(x,k){x.setAttribute('aria-selected',k===i)});tp.forEach(function(x,k){x.classList.toggle('on',k===i)})})});
+  var mb=document.querySelector('.mb'),nv=document.getElementById('nv');mb.addEventListener('click',function(){var o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)});nv.addEventListener('click',function(e){if(e.target.tagName=='A'){nv.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+  // píldora activa rotando
+  var ps=[].slice.call(document.querySelectorAll('.ptrack span')),pi=0;
+  setInterval(function(){ps.forEach(function(s){s.classList.remove('on')});ps[pi%ps.length].classList.add('on');pi++},1400);
+  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(rm||!window.gsap||!window.SplitText||!window.Lenis)return;
+  document.documentElement.classList.add('js');gsap.registerPlugin(ScrollTrigger,SplitText);
+  history.scrollRestoration='manual';scrollTo(0,0);
+  var lenis=new Lenis();lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();lenis.scrollTo(t,{offset:-68})}})});
+  document.querySelectorAll('[data-lines]').forEach(function(el,i){var s=SplitText.create(el,{type:'lines',mask:'lines'});gsap.from(s.lines,{yPercent:110,duration:1.1,ease:'expo.out',stagger:.1,delay:i?0:.2,scrollTrigger:i?{trigger:el,start:'top 88%'}:null})});
+  gsap.from('.hero .tag,.hero p.l,.hero .btn',{opacity:0,y:24,duration:.8,ease:'expo.out',stagger:.12,delay:.7});
+  var hp=document.getElementById('hp'),L=hp.getTotalLength();gsap.set(hp,{strokeDasharray:L,strokeDashoffset:L});gsap.to(hp,{strokeDashoffset:0,duration:1.6,ease:'power2.inOut',delay:1});gsap.from('.hilo .n,.hilo text',{opacity:0,duration:.6,delay:.8});
+  gsap.to('.b1',{yPercent:-30,xPercent:10,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.b2',{yPercent:25,xPercent:-12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  var m=document.getElementById('manifiesto'),sw=SplitText.create(m,{type:'words',wordsClass:'w'});
+  gsap.to(sw.words,{opacity:1,stagger:.1,ease:'none',scrollTrigger:{trigger:m,start:'top 80%',end:'bottom 50%',scrub:true}});
+  gsap.from('.c',{y:60,opacity:0,duration:1,ease:'expo.out',stagger:.12,scrollTrigger:{trigger:'.g4',start:'top 80%'}});
+  gsap.from('.spot',{clipPath:'inset(10% 6% 10% 6% round 30px)',duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'.spot',start:'top 85%'}});
+  gsap.from('.k',{y:40,opacity:0,duration:.9,ease:'expo.out',stagger:.1,scrollTrigger:{trigger:'.cards3',start:'top 85%'}});
+  var vis=[].slice.call(document.querySelectorAll('.vi')),vf=document.querySelector('.vfill');
+  function paso(k){vis.forEach(function(v,j){v.classList.toggle('done',j<k);v.classList.toggle('on',j===k);v.classList.toggle('pend',j>k)})}
+  paso(-1);gsap.set(vf,{scaleY:0});
+  if(innerWidth<=860){gsap.set(vf,{scaleY:1});vis.forEach(function(v,j){ScrollTrigger.create({trigger:v,start:'top 65%',end:'bottom 45%',onToggle:function(t){if(t.isActive)paso(j)}})})}else ScrollTrigger.create({trigger:'.flujo',start:'top top',end:'+=1400',pin:true,scrub:true,onUpdate:function(t){var p=t.progress;gsap.set(vf,{scaleY:p});paso(Math.min(3,Math.floor(p*4.2)-0))}});
+  var tr=document.querySelector('.ptrack'),x=0,b=0,half=function(){return tr.scrollWidth/2+9};
+  gsap.ticker.add(function(){b+=(Math.abs(lenis.velocity||0)-b)*.1;x-=1+b*1.4;if(-x>half())x+=half();tr.style.transform='translateX('+x+'px)'});
+})();
+</script>
+<script>
+(function(){var f=document.getElementById('fm');if(!f)return;
+var W='573150056795';
+function err(id,eid,m){var el=document.getElementById(id),e=document.getElementById(eid);e.textContent=m||'';el.setAttribute('aria-invalid',m?'true':'false');if(m)el.setAttribute('aria-describedby',eid);else el.removeAttribute('aria-describedby');return !m}
+f.addEventListener('submit',function(ev){ev.preventDefault();var v=function(id){return document.getElementById(id).value.trim()};
+var cel=v('f-cel').replace(/[\s()+-]/g,'');
+var ok=[err('f-nom','e-nom',v('f-nom')?'':'Escribe tu nombre.'),
+err('f-ape','e-ape',v('f-ape')?'':'Escribe tu apellido.'),
+err('f-cel','e-cel',/^\d{10,13}$/.test(cel)?'':'Escribe un celular de 10 dígitos, por ejemplo 300 123 4567.'),
+err('f-mail','e-mail',/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('f-mail'))?'':'Escribe un correo válido, por ejemplo nombre@correo.com.'),
+err('f-que','e-que',v('f-que')?'':'Elige qué quieres hacer.'),
+err('f-ok','e-ok',document.getElementById('f-ok').checked?'':'Necesitamos tu autorización para contactarte.')];
+var first=ok.indexOf(false);if(first>-1){f.querySelectorAll('[aria-invalid=true]')[0].focus();return}
+var m='Hola, soy '+v('f-nom')+' '+v('f-ape')+'.\nQuiero: '+v('f-que')+(v('f-mto')?'\nMonto aproximado: '+v('f-mto')+' USDT':'')+'\nCelular: '+v('f-cel')+'\nCorreo: '+v('f-mail')+'\nAutorizo el tratamiento de mis datos (Ley 1581 de 2012).';
+window.open('https://wa.me/'+W+'?text='+encodeURIComponent(m),'_blank','noopener')});
+})();
+</script>
+</body>
+</html>

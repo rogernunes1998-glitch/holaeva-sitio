@@ -1,0 +1,4 @@
+GSAP 3.15.0 — GreenSock "Standard No Charge" license.
+Texto completo: https://gsap.com/standard-license
+Según el README oficial del paquete: 100% gratis, incluidos todos los plugins, también para uso comercial.
+Restricción principal: no usarlo en un producto que compita con Webflow (constructor visual de animaciones).
