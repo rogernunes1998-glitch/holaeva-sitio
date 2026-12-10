@@ -264,8 +264,8 @@ footer{background:#123F39;color:#fff;margin-top:40px;padding:70px var(--pad) 0;o
     </div>
     
     <div class="fd ck"><input type="checkbox" id="f-ok" name="autoriza" required><label for="f-ok">He leído y acepto la <a href="politica-datos.html" target="_blank" rel="noopener">Política de privacidad</a></label><small class="er" id="e-ok"></small></div>
+    <div class="fd ck"><input type="checkbox" id="f-promo" name="promociones"><label for="f-promo">Quiero recibir promociones y novedades de EVA <span class="op">(opcional)</span></label></div>
     <button class="btn" type="submit">Enviar</button>
-    <p class="dir">Tratamos tus datos según la Ley 1581 de 2012.</p>
   </form>
 </section>
 </main>
@@ -329,7 +329,7 @@ err('f-mail','e-mail',/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('f-mail'))?'':'Escribe
 err('f-que','e-que',v('f-que')?'':'Elige qué quieres hacer.'),
 err('f-ok','e-ok',document.getElementById('f-ok').checked?'':'Necesitamos tu autorización para contactarte.')];
 var first=ok.indexOf(false);if(first>-1){f.querySelectorAll('[aria-invalid=true]')[0].focus();return}
-var m='Hola, soy '+v('f-nom')+' '+v('f-ape')+'.\nQuiero: '+v('f-que')+(v('f-mto')?'\nMonto aproximado: '+v('f-mto')+' USDT':'')+'\nCelular: '+v('f-cel')+'\nCorreo: '+v('f-mail')+'\nAutorizo el tratamiento de mis datos (Ley 1581 de 2012).';
+var m='Hola, soy '+v('f-nom')+' '+v('f-ape')+'.\nQuiero: '+v('f-que')+(v('f-mto')?'\nMonto aproximado: '+v('f-mto')+' USDT':'')+'\nCelular: '+v('f-cel')+'\nCorreo: '+v('f-mail')+'\nAcepto la Política de privacidad.'+(document.getElementById('f-promo').checked?'\nSí quiero recibir promociones.':'\nNo quiero recibir promociones.');
 window.open('https://wa.me/'+W+'?text='+encodeURIComponent(m),'_blank','noopener')});
 })();
 </script>
